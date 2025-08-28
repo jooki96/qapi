@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qapi"
+version = "0.1.0"
+description = "Ultra-light Python library for prototyping APIs with path params, simple type conversion, and normalized return handling built on Flask."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{ name = "Mustafa Amir Naif Alimari }]
+dependencies = [
+  "flask>=2.3,<4",
+]
+
+[project.urls]
+Homepage = "https://github.com/jooki96/qapi"
+Issues = "https://github.com/jooki96/qapi/issues"
+
+[tool.setuptools.packages.find]
+where = [""]
+include = ["qapi*"]
